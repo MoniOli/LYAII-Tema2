@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.menuunidad2.Cuadruplos"
+      spacing="15"
+      alignment="CENTER_LEFT"
+      stylesheets="@style.css"
+      style="-fx-background-color: linear-gradient(to right, #6c63ff, #ea899a);"
+      prefWidth="600" prefHeight="400">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Etiqueta de instrucción -->
+    <Label text="Escribe una expresión (ejemplo: a = b + c * d):"
+           style="-fx-font-weight: bold; -fx-text-fill: white;"/>
+
+    <!-- Campo de texto -->
+    <TextField fx:id="txtExpresion"
+               promptText="Ejemplo: a = b + c * d"
+               style="-fx-background-color: #f9f9f9; -fx-border-color: #6c63ff; -fx-border-radius: 8; -fx-background-radius: 8;"/>
+
+    <!-- Botón -->
+    <Button fx:id="btnGenerar"
+            text="Generar Cuádruplos"
+            onAction="#generarCuadruplos"
+            style="-fx-background-color: #6c63ff; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12;"/>
+
+    <!-- Tabla -->
+    <TableView fx:id="tablaCuadruplos"
+               style="-fx-background-color: #ffffff; -fx-border-color: #6c63ff; -fx-border-radius: 12;"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+            <TableColumn fx:id="colOp" text="Operador" prefWidth="120"/>
+            <TableColumn fx:id="colArg1" text="Arg1" prefWidth="120"/>
+            <TableColumn fx:id="colArg2" text="Arg2" prefWidth="120"/>
+            <TableColumn fx:id="colRes" text="Resultado" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>
+
+

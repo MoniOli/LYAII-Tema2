@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/22" fx:controller="com.example.menuunidad2.Triplos">
+
+    <top>
+        <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Gestión de Triplos (Operador, Arg1, Arg2)" BorderPane.alignment="CENTER">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="12.0" />
+         </font></Label>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaTriplos" prefHeight="300">
+            <columns>
+                <TableColumn fx:id="colOperador" prefWidth="100" text="Operador" />
+                <TableColumn fx:id="colArg1" prefWidth="100" text="Arg1" />
+                <TableColumn fx:id="colArg2" prefWidth="100" text="Arg2" />
+                <TableColumn fx:id="colExplicacion" prefWidth="250" text="Explicación" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox alignment="center" spacing="10">
+            <padding>
+                <Insets bottom="10" left="10" right="10" top="10" />
+            </padding>
+            <children>
+                <TextField fx:id="txtOperador" promptText="Operador" />
+                <TextField fx:id="txtArg1" promptText="Arg1" />
+                <TextField fx:id="txtArg2" promptText="Arg2" />
+                <Button onAction="#agregarTriplo" style="-fx-background-color: #ADD8E6;" text="Agregar Triplo">
+               <font>
+                  <Font name="Berlin Sans FB" size="12.0" />
+               </font></Button>
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>

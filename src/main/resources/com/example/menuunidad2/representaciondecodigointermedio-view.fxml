@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/17.0.1"
+      xmlns:fx="http://javafx.com/fxml/1" style="-fx-background-color: linear-gradient(to bottom, #ea899a, #f29175);"
+      fx:controller="com.example.menuunidad2.RepresentacionDeCodigoIntermedio">
+
+    <TextField fx:id="inputField" promptText="Ingresa una expresión, ej: a=b+c*d"/>
+    <ComboBox fx:id="notationBox"/>
+    <Button text="Procesar" onAction="#processExpression"/>
+    <TextArea fx:id="resultArea" prefRowCount="10" prefColumnCount="30"/>
+</VBox>
+

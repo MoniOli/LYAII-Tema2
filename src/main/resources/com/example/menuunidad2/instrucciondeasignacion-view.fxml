@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="400" prefWidth="600" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/22" fx:controller="com.example.menuunidad2.InstruccionDeAsignacion">
+
+    <children>
+        <VBox alignment="CENTER" layoutX="50" layoutY="30" prefWidth="500" spacing="10" style="-fx-background-color: #9400D3;">
+
+            <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text=" Instrucción de Asignación" />
+
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Variable:" />
+                <TextField fx:id="variableName" promptText="Ej: x" />
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Expresión 1:" />
+                <TextField fx:id="expression1" promptText="Ej: Hola" />
+            </HBox>
+
+            <HBox alignment="CENTER" spacing="10">
+                <Label text="Expresión 2:" />
+                <TextField fx:id="expression2" promptText="Ej: Mundo" />
+            </HBox>
+
+            <Button fx:id="assignButton" onAction="#onAssignClick" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;" text="Asignar" />
+
+            <Label fx:id="outputLabel" style="-fx-font-size: 14px;" text="Esperando asignación..." />
+
+            <Label style="-fx-font-weight: bold;" text="Historial de asignaciones:" />
+            <ListView fx:id="historyList" prefHeight="150" />
+        </VBox>
+    </children>
+</AnchorPane>
